@@ -1,0 +1,92 @@
+{
+  "users": [
+    {
+      "id": "21cd",
+      "username": "Madhusmita",
+      "age": "23",
+      "email": "madhusmita@gmail.com",
+      "password": "123",
+      "dob": "2026-03-11",
+      "city": "Bangalore",
+      "gender": "Female"
+    },
+    {
+      "id": "d1a2",
+      "username": "Misty Sahoo",
+      "age": "23",
+      "email": "Misty123@gmail.com",
+      "password": "123",
+      "dob": "2026-03-02",
+      "city": "Hyderabad",
+      "gender": "Female"
+    },
+    {
+      "id": "31a0",
+      "username": "Madhusmita",
+      "age": "23",
+      "email": "sahoomadhusmita@gmail.com",
+      "password": "1234",
+      "dob": "2026-03-03",
+      "city": "Bangalore",
+      "gender": "Female"
+    },
+    {
+      "id": "0c37",
+      "username": "Ashu",
+      "age": "23",
+      "email": "Ashu123@gmail.com",
+      "password": "123",
+      "dob": "2026-03-10",
+      "city": "Mumbai",
+      "gender": "Male"
+    }
+  ],
+  "notes": [
+    {
+      "id": "dc38",
+      "title": "Python Class",
+      "description": "Concept in complete in python",
+      "tags": "#Complete😍"
+    },
+    {
+      "id": "fa08",
+      "title": "React class",
+      "description": "Today is complete for react but  i am not complete",
+      "tags": "##🥲"
+    },
+    {
+      "id": "a073",
+      "title": "Webtech class is complete",
+      "description": "Webtech class concept is completed",
+      "tags": "####🤘😍"
+    },
+    {
+      "id": "561d",
+      "title": "Propose",
+      "description": "Love  day",
+      "tags": "🩷"
+    },
+    {
+      "id": "ef28",
+      "title": "Python Class",
+      "description": "Pathon concept already complete",
+      "tags": "#Complete😍",
+      "userId": "31a0"
+    },
+    {
+      "id": "feaa",
+      "title": "Civil",
+      "description": "Today work in civil department",
+      "tags": "####🤘😍",
+      "userId": "0c37"
+    },
+    {
+      "id": "e98c",
+      "title": "React class",
+      "description": "this concept is done",
+      "tags": "#Complete😍",
+      "userId": "d1a2"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
